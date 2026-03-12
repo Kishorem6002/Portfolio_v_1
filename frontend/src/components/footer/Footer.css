@@ -1,0 +1,18 @@
+.footer {
+  background: var(--bg-secondary);
+  padding: 40px 0;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 24px 0;
+  }
+}
+
+.footer p {
+  color: var(--text-secondary);
+  font-size: 15px;
+  font-weight: 500;
+}

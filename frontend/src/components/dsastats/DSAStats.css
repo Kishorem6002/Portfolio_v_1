@@ -1,0 +1,128 @@
+.dsastats {
+  background: var(--bg-color);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+@media (max-width: 480px) {
+  .stats-grid {
+    gap: 1.25rem;
+  }
+}
+
+.stat-card {
+  background: var(--bg-color-light);
+  padding: 2rem;
+  border-radius: 15px;
+  border: 1px solid rgba(148, 163, 184, 0.1);
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 480px) {
+  .stat-card {
+    padding: 1.5rem;
+  }
+
+  .stat-header h3 {
+    font-size: 1.25rem;
+  }
+
+  .stat-item h4 {
+    font-size: 2rem;
+  }
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(99, 102, 241, 0.3);
+}
+
+.stat-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  color: var(--primary-color);
+}
+
+.stat-header h3 {
+  font-size: 1.5rem;
+}
+
+.stat-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-item h4 {
+  font-size: 2.5rem;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.5rem;
+}
+
+.stat-item p {
+  color: var(--secondary-color);
+}
+
+.difficulty-stats {
+  display: flex;
+  justify-content: space-around;
+  gap: 1rem;
+}
+
+.difficulty-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.difficulty-item span {
+  color: var(--secondary-color);
+  font-size: 0.9rem;
+}
+
+.difficulty-item strong {
+  font-size: 1.5rem;
+}
+
+.difficulty-item.easy strong {
+  color: #22c55e;
+}
+
+.difficulty-item.medium strong {
+  color: #f59e0b;
+}
+
+.difficulty-item.hard strong {
+  color: #ef4444;
+}
+
+.github-stats {
+  display: flex;
+  justify-content: space-around;
+  gap: 1rem;
+}
+
+@media screen and (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .difficulty-stats,
+  .github-stats {
+    flex-direction: column;
+  }
+}

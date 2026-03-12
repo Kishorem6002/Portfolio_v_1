@@ -1,0 +1,35 @@
+.about {
+  background: var(--bg-primary);
+  padding-bottom: 0;
+}
+
+.about-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .about-content {
+    text-align: left;
+    padding: 0 2rem;
+  }
+}
+
+.about-content p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+}
+
+@media (max-width: 480px) {
+  .about-content p {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+}
+
+.about-content p:last-child {
+  margin-bottom: 0;
+}
